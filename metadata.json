@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Midnight"
+            }
+        ],
+        "Name": "Windows 11 Style Snap",
+        "Description": "Meta+Arrow keys behave like Windows 11: maximize, minimize, snap halves/quarters, and step back to the previous position with the opposite arrow. Use the quicksetup script from the repo for easier install",
+        "Icon": "preferences-system-windows-move",
+        "Id": "winsnapeleven",
+        "Version": "1.0.0",
+        "License": "GPLv3",
+        "Website": "https://github.com/MIDNI6HT/kwin-winsnapeleven"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}
