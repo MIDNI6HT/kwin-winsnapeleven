@@ -1,4 +1,4 @@
-# kwin-winsnap
+# kwin-winsnapeleven
 Windows 11 like snapping functionalities for KDE plasma using a Kwin script.
 Meta+Arrow keys maximize, minimize, and snap windows to halves and quarters. Pressing the opposite arrow takes the window back to where it was, the same way Windows does.
 
@@ -44,7 +44,7 @@ Meta+PgUp (maximize) and Meta+PgDown (minimize) are not affected.
 
 #### 2. Install and enable the script
 
-1. Download `kwin-winsnap.kwinscript` from the [Releases](https://github.com/MIDNI6HT/kwin-winsnap/releases) page.
+1. Download `kwin-winsnapeleven.kwinscript` from the [Releases](https://github.com/MIDNI6HT/kwin-winsnapeleven/releases) page.
 2. Open **System Settings → Window Management → KWin Scripts**.
 3. Click **Install from File…** and pick the downloaded file.
 4. Tick **Windows 11 Style Snap** and click **Apply**.
